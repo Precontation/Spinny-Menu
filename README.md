@@ -1,4 +1,7 @@
 # Spinny Menu
+> [!WARNING]
+> **Archived — moved to Codeberg**
+
 
 Adds a button that makes it so when you click it, the entire screen rotates by 10 degrees.
 
